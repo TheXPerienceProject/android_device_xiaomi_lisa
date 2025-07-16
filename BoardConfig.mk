@@ -15,6 +15,10 @@ TARGET_BOOTLOADER_BOARD_NAME := lisa
 # Display
 TARGET_SCREEN_DENSITY := 400
 
+# Init
+TARGET_INIT_VENDOR_LIB := //$(DEVICE_PATH):init_xiaomi_lisa
+TARGET_RECOVERY_DEVICE_MODULES := init_xiaomi_lisa
+
 # Kernel
 TARGET_KERNEL_CONFIG += vendor/lisa_QGKI.config
 
