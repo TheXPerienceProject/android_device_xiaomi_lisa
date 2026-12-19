@@ -38,8 +38,8 @@ TARGET_ODM_PROP += $(DEVICE_PATH)/odm.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 TARGET_SYSTEM_PROP += $(COMMON_PATH)/system.prop
 
-# Inherit MiuiCamera Makefile
--include vendor/xiaomi/miuicamera-$(PRODUCT_DEVICE)/BoardConfig.mk
+# Inherit from proprietary files for Leica Camera
+-include vendor/xiaomi/redwood-miuicamera/products/board.mk
 
 # Include proprietary files
 include vendor/xiaomi/lisa/BoardConfigVendor.mk
