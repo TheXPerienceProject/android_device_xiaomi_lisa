@@ -3,6 +3,7 @@
 # SPDX-FileCopyrightText: 2024 The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 #
+# Run with only-target flag
 
 from extract_utils.fixups_blob import (
     blob_fixup,

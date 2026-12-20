@@ -8,7 +8,7 @@
 $(call inherit-product, device/xiaomi/sm8350-common/common.mk)
 
 $(call soong_config_set,camera,package_name,com.android.camera)
-$(call inherit-product-if-exists, vendor/xiaomi/redwood-miuicamera/products/miuicamera.mk)
+#$(call inherit-product-if-exists, vendor/xiaomi/redwood-miuicamera/products/miuicamera.mk)
 
 PRODUCT_PACKAGES += \
     Aperture

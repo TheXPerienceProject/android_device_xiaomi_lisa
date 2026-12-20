@@ -39,7 +39,7 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 TARGET_SYSTEM_PROP += $(COMMON_PATH)/system.prop
 
 # Inherit from proprietary files for Leica Camera
--include vendor/xiaomi/redwood-miuicamera/products/board.mk
+#-include vendor/xiaomi/redwood-miuicamera/products/board.mk
 
 # Include proprietary files
 include vendor/xiaomi/lisa/BoardConfigVendor.mk
